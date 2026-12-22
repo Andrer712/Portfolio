@@ -2453,7 +2453,80 @@ main,
   }
 }
 
+@media (max-width: 768px) {
+  .sphere {
+    animation: none !important;
+    filter: none;
+    box-shadow: none;
+    background: radial-gradient(
+      circle at 35% 30%,
+      rgba(255, 224, 102, 0.3) 0%,
+      rgba(245, 197, 24, 0.2) 24%,
+      rgba(138, 98, 8, 0.12) 48%,
+      transparent 72%
+    );
+  }
+
+  .glass-card {
+    background: rgba(14, 14, 18, 0.84);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+  }
+
+  .glass-card::before {
+    display: none;
+  }
+
+  .navbar__inner,
+  .navbar.is-scrolled .navbar__inner,
+  .nav-links {
+    background: rgba(14, 14, 18, 0.84);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+  }
+
+  .project-card,
+  .card[data-project] {
+    contain: content;
+  }
+}
+
 @media (hover: none) {
+  .sphere {
+    animation: none !important;
+    filter: none;
+    box-shadow: none;
+    background: radial-gradient(
+      circle at 35% 30%,
+      rgba(255, 224, 102, 0.3) 0%,
+      rgba(245, 197, 24, 0.2) 24%,
+      rgba(138, 98, 8, 0.12) 48%,
+      transparent 72%
+    );
+  }
+
+  .glass-card {
+    background: rgba(14, 14, 18, 0.84);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+  }
+
+  .glass-card::before {
+    display: none;
+  }
+
+  .navbar__inner,
+  .navbar.is-scrolled .navbar__inner {
+    background: rgba(14, 14, 18, 0.84);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+  }
+
+  .project-card,
+  .card[data-project] {
+    contain: content;
+  }
+
   .glass-card:not(.hero-capsule):hover,
   .card:hover {
     transform: none;

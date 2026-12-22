@@ -293,14 +293,13 @@
   }
 
   function setupSpotlight() {
+    const supportsFinePointer =
+      typeof window.matchMedia === "function" &&
+      window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+    if (!supportsFinePointer) return;
+
     const cards = Array.from(document.querySelectorAll(".glass-card")).filter(isElement);
     if (!cards.length) return;
-    if (
-      typeof window.matchMedia === "function" &&
-      !window.matchMedia("(hover: hover) and (pointer: fine)").matches
-    ) {
-      return;
-    }
 
     cards.forEach((card) => {
       const update = (event) => {
