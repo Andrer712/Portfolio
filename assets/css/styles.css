@@ -1,5 +1,3 @@
-@import url("https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap");
-
 :root {
   color-scheme: dark;
 
@@ -214,6 +212,7 @@ pre {
   aspect-ratio: 1;
   border-radius: 50%;
   will-change: transform;
+  filter: none;
   box-shadow:
     inset -34px -46px 80px rgba(0, 0, 0, 0.8),
     inset 22px 26px 50px rgba(255, 224, 102, 0.2),
@@ -232,8 +231,8 @@ pre {
     #d0a00c 28%,
     #8a6208 44%,
     #3d2d07 64%,
-    #141017 84%,
-    #09090b 100%
+    rgba(20, 16, 23, 0.55) 84%,
+    transparent 100%
   );
   animation: drift-one 20s ease-in-out infinite;
 }
@@ -249,8 +248,8 @@ pre {
     #b8840b 30%,
     #6b4c07 48%,
     #261d08 72%,
-    #0e0d11 90%,
-    #09090b 100%
+    rgba(14, 13, 17, 0.55) 90%,
+    transparent 100%
   );
   animation: drift-two 24s ease-in-out infinite;
 }
@@ -265,8 +264,8 @@ pre {
     #d9a40c 18%,
     #8a6208 38%,
     #3b2b07 62%,
-    #141014 86%,
-    #09090b 100%
+    rgba(20, 16, 20, 0.55) 86%,
+    transparent 100%
   );
   animation: drift-three 28s ease-in-out infinite;
 }
@@ -2468,9 +2467,9 @@ main,
   }
 
   .glass-card {
-    background: rgba(14, 14, 18, 0.84);
-    -webkit-backdrop-filter: blur(8px);
-    backdrop-filter: blur(8px);
+    background: linear-gradient(155deg, rgba(22, 22, 27, 0.95) 0%, rgba(11, 11, 14, 0.98) 100%);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
   }
 
   .glass-card::before {
@@ -2480,9 +2479,9 @@ main,
   .navbar__inner,
   .navbar.is-scrolled .navbar__inner,
   .nav-links {
-    background: rgba(14, 14, 18, 0.84);
-    -webkit-backdrop-filter: blur(8px);
-    backdrop-filter: blur(8px);
+    background: linear-gradient(155deg, rgba(22, 22, 27, 0.95) 0%, rgba(11, 11, 14, 0.98) 100%);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
   }
 
   .project-card,
@@ -2506,9 +2505,9 @@ main,
   }
 
   .glass-card {
-    background: rgba(14, 14, 18, 0.84);
-    -webkit-backdrop-filter: blur(8px);
-    backdrop-filter: blur(8px);
+    background: linear-gradient(155deg, rgba(22, 22, 27, 0.95) 0%, rgba(11, 11, 14, 0.98) 100%);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
   }
 
   .glass-card::before {
@@ -2517,9 +2516,9 @@ main,
 
   .navbar__inner,
   .navbar.is-scrolled .navbar__inner {
-    background: rgba(14, 14, 18, 0.84);
-    -webkit-backdrop-filter: blur(8px);
-    backdrop-filter: blur(8px);
+    background: linear-gradient(155deg, rgba(22, 22, 27, 0.95) 0%, rgba(11, 11, 14, 0.98) 100%);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
   }
 
   .project-card,
