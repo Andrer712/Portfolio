@@ -14,9 +14,10 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111114'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial, sans-serif' font-size='27' font-weight='700' fill='%23F5C518'%3EAR%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap">
-  <link rel="stylesheet" href="../assets/css/styles.css">
-  <script src="../assets/js/app.js" defer></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap"></noscript>
+  <link rel="stylesheet" href="../assets/css/styles.css?v=4">
+  <script src="../assets/js/app.js?v=4" defer></script>
   <style>
     .dock-contact {
       display: inline-flex;
@@ -71,22 +72,24 @@
       flex: 1;
     }
 
-    .project-card:hover .card__title {
-      color: var(--gold-light);
-    }
+    @media (hover: hover) and (pointer: fine) {
+      .project-card:hover .card__title {
+        color: var(--gold-light);
+      }
 
-    .project-card:hover .card__link {
-      gap: 11px;
-      color: var(--gold-light);
-    }
+      .project-card:hover .card__link {
+        gap: 11px;
+        color: var(--gold-light);
+      }
 
-    .project-card:hover .card__link::after {
-      transform: translate(2px, -2px);
-    }
+      .project-card:hover .card__link::after {
+        transform: translate(2px, -2px);
+      }
 
-    .project-card:hover .tech-tag {
-      border-color: rgba(245, 197, 24, 0.3);
-      background: rgba(245, 197, 24, 0.085);
+      .project-card:hover .tech-tag {
+        border-color: rgba(245, 197, 24, 0.3);
+        background: rgba(245, 197, 24, 0.085);
+      }
     }
 
     .card__footer-actions {

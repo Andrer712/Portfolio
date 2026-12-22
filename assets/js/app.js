@@ -302,19 +302,47 @@
     if (!cards.length) return;
 
     cards.forEach((card) => {
-      const update = (event) => {
-        const rect = card.getBoundingClientRect();
-        if (!rect.width || !rect.height) return;
-        card.style.setProperty("--mouse-x", `${event.clientX - rect.left}px`);
-        card.style.setProperty("--mouse-y", `${event.clientY - rect.top}px`);
+      let rect = card.getBoundingClientRect();
+      let frame = 0;
+      let pointerX = 0;
+      let pointerY = 0;
+
+      const measure = () => {
+        rect = card.getBoundingClientRect();
       };
 
-      card.addEventListener("pointerenter", update, { passive: true });
-      card.addEventListener("pointermove", update, { passive: true });
+      const apply = () => {
+        frame = 0;
+        if (!rect.width || !rect.height) return;
+        card.style.setProperty("--mouse-x", `${pointerX - rect.left}px`);
+        card.style.setProperty("--mouse-y", `${pointerY - rect.top}px`);
+      };
+
+      const handleMove = (event) => {
+        pointerX = event.clientX;
+        pointerY = event.clientY;
+        if (frame) return;
+        frame = window.requestAnimationFrame(apply);
+      };
+
+      card.addEventListener(
+        "pointerenter",
+        (event) => {
+          measure();
+          handleMove(event);
+        },
+        { passive: true }
+      );
+      card.addEventListener("pointermove", handleMove, { passive: true });
       card.addEventListener("pointerleave", () => {
+        if (frame) {
+          window.cancelAnimationFrame(frame);
+          frame = 0;
+        }
         card.style.removeProperty("--mouse-x");
         card.style.removeProperty("--mouse-y");
       });
+      window.addEventListener("resize", measure, { passive: true });
     });
   }
 
@@ -325,15 +353,34 @@
     const reduceMotion =
       typeof window.matchMedia === "function" &&
       window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduceMotion || !("IntersectionObserver" in window)) {
-      elements.forEach((element) => element.classList.add("is-visible"));
+    const mobileOrTouch =
+      typeof window.matchMedia === "function" &&
+      window.matchMedia("(max-width: 768px), (hover: none)").matches;
+
+    if (reduceMotion || mobileOrTouch || !("IntersectionObserver" in window)) {
+      elements.forEach((element) => {
+        element.classList.add("is-visible");
+        element.style.removeProperty("--reveal-delay");
+        element.style.willChange = "auto";
+      });
       return;
     }
+
+    const cleanup = (element) => {
+      const handleEnd = (event) => {
+        if (event.target !== element) return;
+        element.removeEventListener("transitionend", handleEnd);
+        element.style.removeProperty("--reveal-delay");
+        element.style.willChange = "auto";
+      };
+      element.addEventListener("transitionend", handleEnd);
+    };
 
     elements.forEach((element, index) => {
       if (!element.style.getPropertyValue("--reveal-delay")) {
         element.style.setProperty("--reveal-delay", `${Math.min(index * 55, 330)}ms`);
       }
+      cleanup(element);
     });
 
     const observer = new IntersectionObserver(
