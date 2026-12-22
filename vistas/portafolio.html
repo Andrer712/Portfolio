@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09090B">
+  <meta name="description" content="Portafolio de Andrés Ricardo: 9 proyectos del ecosistema Zarage. Seguridad y cifrado de conocimiento cero, herramientas desktop, descargas multimedia y utilidades en Rust, Tauri y PowerShell.">
+  <meta name="author" content="Andrés Ricardo">
+  <meta property="og:title" content="Portafolio | Andrés Ricardo — andrés.dev">
+  <meta property="og:description" content="Explora los proyectos de Andrés Ricardo: ZarageNotes, ZarageElesi, ZarageDatalinker, ZarageYT, ZarageCalendar, ZarageWebBrowser, ZaragePDF, ZarageInstaller y Socio Heart Link.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <title>Portafolio | Andrés Ricardo — andrés.dev</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111114'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial, sans-serif' font-size='27' font-weight='700' fill='%23F5C518'%3EAR%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <script src="../assets/js/app.js" defer></script>
+  <style>
+    .dock-contact {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-muted);
+      font-family: var(--font-mono);
+      font-size: 0.58rem;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      line-height: 1.4;
+      white-space: nowrap;
+    }
+
+    .dock-contact a {
+      color: var(--text-muted);
+      transition: color var(--transition);
+    }
+
+    .dock-contact a:hover,
+    .dock-contact a:focus-visible {
+      color: var(--gold-light);
+    }
+
+    .dock-contact span {
+      color: var(--gold);
+    }
+
+    .portfolio-intro {
+      padding-top: calc(var(--nav-height) + clamp(28px, 5vw, 52px));
+      padding-bottom: clamp(16px, 2.5vw, 24px);
+    }
+
+    .intro-card {
+      padding: clamp(26px, 4vw, 46px);
+    }
+
+    .intro-card .section__header {
+      margin-bottom: clamp(22px, 3vw, 32px);
+    }
+
+    .projects-section {
+      padding-top: 0;
+    }
+
+    .project-card {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .project-card .card__body {
+      flex: 1;
+    }
+
+    .project-card:hover .card__title {
+      color: var(--gold-light);
+    }
+
+    .project-card:hover .card__link {
+      gap: 11px;
+      color: var(--gold-light);
+    }
+
+    .project-card:hover .card__link::after {
+      transform: translate(2px, -2px);
+    }
+
+    .project-card:hover .tech-tag {
+      border-color: rgba(245, 197, 24, 0.3);
+      background: rgba(245, 197, 24, 0.085);
+    }
+
+    .card__footer-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 8px;
+    }
+
+    @media (max-width: 980px) {
+      .dock-contact {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <div class="ambient" aria-hidden="true">
+    <div class="sphere sphere--one"></div>
+    <div class="sphere sphere--two"></div>
+    <div class="sphere sphere--three"></div>
+  </div>
+
+  <header class="navbar" id="site-header">
+    <nav class="navbar__inner" aria-label="Navegación principal">
+      <a class="brand brand--dev" href="../index.html" aria-label="andrés.dev, volver al inicio">
+        <span class="brand__mark" aria-hidden="true">AR</span>
+        <span class="brand__text">
+          <span class="brand__name">andrés<span class="brand__dev">.dev</span></span>
+        </span>
+      </a>
+
+      <ul class="nav-links" id="primary-navigation">
+        <li><a class="nav-link" href="../index.html">Inicio</a></li>
+        <li><a class="nav-link is-active" href="portafolio.html" aria-current="page">Portafolio</a></li>
+        <li><a class="nav-link" href="#contacto">Contacto</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="dock-contact" aria-label="Datos de contacto de Andrés Ricardo">
+          <a href="mailto:andres.ricardo.col@gmail.com">andres.ricardo.col@gmail.com</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://wa.me/573155696805" target="_blank" rel="noopener noreferrer">+57 315 569 6805</a>
+        </div>
+        <a class="btn btn--gold-outline btn--sm" href="#contacto">Hablemos</a>
+        <button class="nav-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="Abrir menú de navegación">
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="section section--tight portfolio-intro" aria-labelledby="portfolio-title">
+      <div class="container">
+        <article class="glass-card intro-card animate-fade-up">
+          <div class="section__header section__header--center">
+            <span class="section__eyebrow">Portafolio · Andrés Ricardo</span>
+            <h1 class="section__title" id="portfolio-title" style="font-size: clamp(2.3rem, 5vw, 3.8rem);">Software que <span>ya tiene forma</span></h1>
+            <p class="section__lead">
+              Nueve proyectos nacidos de problemas reales: privacidad de conocimiento cero, firmas multiparte, gestión de discos, descargas multimedia, calendario, navegador, PDFs, instalación y una app web. Filtra por categoría y abre cada tarjeta para ver el detalle.
+            </p>
+          </div>
+
+          <div class="hero__actions" role="group" aria-label="Filtrar proyectos por categoría">
+            <button class="btn btn--primary btn--sm is-active" type="button" data-filter="all" aria-pressed="true">Todos</button>
+            <button class="btn btn--ghost btn--sm" type="button" data-filter="security" aria-pressed="false">Seguridad &amp; Cifrado</button>
+            <button class="btn btn--ghost btn--sm" type="button" data-filter="desktop" aria-pressed="false">Desktop &amp; OS</button>
+            <button class="btn btn--ghost btn--sm" type="button" data-filter="web" aria-pressed="false">Web &amp; Media</button>
+            <button class="btn btn--ghost btn--sm" type="button" data-filter="utilities" aria-pressed="false">Utilidades</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--tight projects-section" aria-label="Lista de proyectos">
+      <div class="container">
+        <div class="cards-grid cards-grid--2" id="projects-grid">
+          <article class="glass-card project-card reveal" id="zaragenotes" data-project="zaragenotes" data-category="security" data-architecture="XChaCha20-Poly1305 (AEAD, nonce 24 bytes, clave 256 bits, AAD); Argon2id (64 MiB, 3 iteraciones, 4 hilos, salt 16 bytes) para KEK/DEK; recuperación SHA-256 + Crockford Base32; vinculación QR con X25519; DPAPI en Windows.">
+            <div class="card__media project-visual">
+              <span class="card__badge">Seguridad · Zero-Knowledge</span>
+              <div class="project-visual__window" aria-hidden="true">
+                <div class="project-visual__bar"><span></span><span></span><span></span></div>
+                <div class="project-visual__line project-visual__line--title"></div>
+                <div class="project-visual__line project-visual__line--gold"></div>
+                <div class="project-visual__line"></div>
+                <div class="project-visual__line project-visual__line--short"></div>
+                <div class="project-visual__chips"><span></span><span></span></div>
+              </div>
+            </div>
+            <div class="card__body">
+              <div class="card__meta">
+                <span>01 · Seguridad</span>
+                <span>Rust + Tauri + TS</span>
+              </div>
+              <h2 class="card__title">ZarageNotes</h2>
+              <p class="card__text">
+                Bloc de notas y gestor de secretos zero-knowledge en Tauri (Rust + TS) para Windows y Android. Bóveda local, sincronización con Google Drive y desbloqueo rápido (PIN/patrón/biometría).
+              </p>
+              <div class="card__tags">
+                <span class="tech-tag">Rust</span>
+                <span class="tech-tag">Tauri</span>
+                <span class="tech-tag">XChaCha20-Poly1305</span>
+                <span class="tech-tag">Argon2id</span>
+              </div>
+              <div class="card__footer">
+                <span class="badge">Zero-Knowledge</span>
+                <button class="btn btn--ghost btn--sm" type="button" data-open-modal="project-modal" data-project="zaragenotes" aria-haspopup="dialog" aria-controls="project-modal">
+                  Ver detalle
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                    <path d="M5 12h14"></path>
+                    <path d="m13 6 6 6-6 6"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal" id="zarageelesi" data-project="zarageelesi" data-category="utilities" data-architecture="Flujo multiparte con carga de documento, posicionamiento de campos de firma, enlaces individuales por firmante y consolidación final en un único PDF firmado.">
+            <div class="card__media project-visual project-visual--elesi">
+              <span class="card__badge">Utilidades · Firmas</span>
+              <div class="project-visual__window project-visual__window--center" aria-hidden="true">
+                <span class="project-visual__glyph">E</span>
+                <div class="project-visual__line project-visual__line--gold"></div>
+                <div class="project-visual__line project-visual__line--short"></div>
+              </div>
+            </div>
+            <div class="card__body">
+              <div class="card__meta">
+                <span>02 · Utilidades</span>
+                <span>Rust + Tauri</span>
+              </div>
+              <h2 class="card__title">ZarageElesi</h2>
+              <p class="card__text">
+                Plataforma de firmas digitales multiparte para subir documentos, posicionar firmas, enviar enlaces individuales por firmante y consolidar un único PDF firmado.
+              </p>
+              <div class="card__tags">
+                <span class="tech-tag">Rust</span>
+                <span class="tech-tag">Tauri</span>
+                <span class="tech-tag">PDF</span>
+                <span class="tech-tag">Firmas</span>
+              </div>
+              <div class="card__footer">
+                <span class="badge">Multiparte</span>
+                <button class="btn btn--ghost btn--sm" type="button" data-open-modal="project-modal" data-project="zarageelesi" aria-haspopup="dialog" aria-controls="project-modal">
+                  Ver detalle
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                    <path d="M5 12h14"></path>
+                    <path d="m13 6 6 6-6 6"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal" id="zaragedatalinker" data-project="zaragedatalinker" data-category="desktop" data-architecture="Script PowerShell con interfaz WPF negro y dorado que mueve carpetas pesadas a otro disco y crea una unión mklink /J en la ruta original para conservar la compatibilidad de las aplicaciones.">
+            <div class="card__media project-visual">
+              <span class="card__badge">Desktop &amp; OS · Windows</span>
+              <div class="project-visual__window project-visual__window--center" aria-hidden="true">
+                <span class="project-visual__glyph">DL</span>
+                <div class="project-visual__line project-visual__line--gold"></div>
+                <div class="project-visual__line project-visual__line--short"></div>
+              </div>
+            </div>
+            <div class="card__body">
+              <div class="card__meta">
+                <span>03 · Desktop &amp; OS</span>
+                <span>PowerShell + WPF</span>
+              </div>
+              <h2 class="card__title">ZarageDatalinker</h2>
+              <p class="card__text">
+                Herramienta PowerShell (WPF) con interfaz negro y dorado que mueve carpetas pesadas a otro disco y deja un enlace de unión (mklink /J) transparente para los programas.
+              </p>
+              <div class="card__tags">
+                <span class="tech-tag">PowerShell</span>
+                <span class="tech-tag">WPF</span>
+                <span class="tech-tag">mklink /J</span>
+                <span class="tech-tag">Windows</span>
+              </div>
+              <div class="card__footer">
+                <span class="badge">Windows</span>
+                <button class="btn btn--ghost btn--sm" type="button" data-open-modal="project-modal" data-project="zaragedatalinker" aria-haspopup="dialog" aria-controls="project-modal">
+                  Ver detalle
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                    <path d="M5 12h14"></path>
+                    <path d="m13 6 6 6-6 6"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal" id="zarageyt" data-project="zarageyt" data-category="web" data-architecture="Interfaz negro/dorado sobre yt-dlp y FFmpeg para descargar videos en cualquier calidad (MP4) o extraer audio (MP3) con metadatos, miniaturas y subtítulos.">
+            <div class="card__media project-visual">
+              <span class="card__badge">Web &amp; Media · Descargas</span>
+              <div class="project-visual__window project-visual__window--center" aria-hidden="true">
+                <span class="project-visual__glyph">YT</span>
+                <div class="project-visual__line project-visual__line--gold"></div>
+                <div class="project-visual__line project-visual__line--short"></div>
+              </div>
+            </div>
+            <div class="card__body">
+              <div class="card__meta">
+                <span>04 · Web &amp; Media</span>
+                <span>yt-dlp + FFmpeg</span>
+              </div>
+              <h2 class="card__title">ZarageYT</h2>
+              <p class="card__text">
+                Gestor multimedia basado en yt-dlp con interfaz negro/dorado para descargar videos en cualquier calidad (MP4) o audio (MP3) con metadatos, miniaturas y subtítulos.
+              </p>
+              <div class="card__tags">
+                <span class="tech-tag">yt-dlp</span>
+                <span class="tech-tag">MP4</span>
+                <span class="tech-tag">MP3</span>
+                <span class="tech-tag">Subtítulos</span>
+              </div>
+              <div class="card__footer">
+                <span class="badge">Media</span>
+                <button class="btn btn--ghost btn--sm" type="button" data-open-modal="project-modal" data-project="zarageyt" aria-haspopup="dialog" aria-controls="project-modal">
+                  Ver detalle
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                    <path d="M5 12h14"></path>
+                    <path d="m13 6 6 6-6 6"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal" id="zaragecalendar" data-project="zaragecalendar" data-category="desktop" data-architecture="Aplicación multiplataforma en Rust y Tauri con almacenamiento local, grupos temáticos, vistas rápidas, temas oscuros personalizables y sincronización cifrada con Google Drive.">
+            <div class="card__media project-visual project-visual--calendar">
+              <span class="card__badge">Desktop &amp; OS · Calendario</span>
+              <div class="project-visual__calendar" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span class="is-marked"></span><span></span><span class="is-active"></span><span></span><span></span>
+                <span></span><span></span><span></span><span class="is-marked"></span><span></span><span></span><span></span>
+              </div>
+            </div>
+            <div class="card__body">
+              <div class="card__meta">
+                <span>05 · Desktop &amp; OS</span>
+                <span>Rust + Tauri</span>
+              </div>
+              <h2 class="card__title">ZarageCalendar</h2>
+              <p class="card__text">
+                Calendario multiplataforma en Rust y Tauri con grupos temáticos, vistas rápidas, temas oscuros personalizables y sincronización cifrada en Google Drive.
+              </p>
+              <div class="card__tags">
+                <span class="tech-tag">Rust</span>
+                <span class="tech-tag">Tauri</span>
+                <span class="tech-tag">Multiplataforma</span>
+                <span class="tech-tag">Google Drive</span>
+              </div>
+              <div class="card__footer">
+                <span class="badge">Calendario</span>
+                <button class="btn btn--ghost btn--sm" type="button" data-open-modal="project-modal" data-project="zaragecalendar" aria-haspopup="dialog" aria-controls="project-modal">
+                  Ver detalle
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                    <path d="M5 12h14"></path>
+                    <path d="m13 6 6 6-6 6"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal" id="zaragewebbrowser" data-project="zaragewebbrowser" data-category="web" data-architecture="Navegador construido en Rust con adblock-rust integrado, módulos de control de medios, menús contextuales propios y una capa visual con esquinas redondeadas.">
+            <div class="card__media project-visual">
+              <span class="card__badge">Web &amp; Media · Navegador</span>
+              <div class="project-visual__window" aria-hidden="true">
+                <div class="project-visual__bar"><span></span><span></span><span></span></div>
+                <div class="project-visual__line project-visual__line--title"></div>
+                <div class="project-visual__line project-visual__line--gold"></div>
+                <div class="project-visual__line"></div>
+                <div class="project-visual__line project-visual__line--short"></div>
+              </div>
+            </div>
+            <div class="card__body">
+              <div class="card__meta">
+                <span>06 · Web &amp; Media</span>
+                <span>Rust + WebView</span>
+              </div>
+              <h2 class="card__title">ZarageWebBrowser</h2>
+              <p class="card__text">
+                Navegador personalizado en Rust con bloqueo de anuncios integrado (adblock-rust), módulos de control de medios, menús contextuales y esquinas redondeadas.
+              </p>
+              <div class="card__tags">
+                <span class="tech-tag">Rust</span>
+                <span class="tech-tag">adblock-rust</span>
+                <span class="tech-tag">WebView</span>
+                <span class="tech-tag">Privacidad</span>
+              </div>
+              <div class="card__footer">
+                <span class="badge">Navegador</span>
+                <button class="btn btn--ghost btn--sm" type="button" data-open-modal="project-modal" data-project="zaragewebbrowser" aria-haspopup="dialog" aria-controls="project-modal">
+                  Ver detalle
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                    <path d="M5 12h14"></path>
+                    <path d="m13 6 6 6-6 6"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal" id="zaragepdf" data-project="zaragepdf" data-category="desktop" data-architecture="Utilidad Rust + Tauri para conversión Word a PDF y compresión por lotes de hasta 20 PDFs en archivos individuales, con tema negro/dorado y opción verde militar.">
+            <div class="card__media project-visual">
+              <span class="card__badge">Desktop &amp; OS · Documentos</span>
+              <div class="project-visual__window project-visual__window--center" aria-hidden="true">
+                <span class="project-visual__glyph">PDF</span>
+                <div class="project-visual__line project-visual__line--gold"></div>
+                <div class="project-visual__line project-visual__line--short"></div>
+              </div>
+            </div>
+            <div class="card__body">
+              <div class="card__meta">
+                <span>07 · Desktop &amp; OS</span>
+                <span>Rust + Tauri</span>
+              </div>
+              <h2 class="card__title">ZaragePDF</h2>
+              <p class="card__text">
+                Utilidad en Rust y Tauri para convertir Word a PDF y comprimir lotes de hasta 20 PDFs en archivos individuales, con interfaz negro/dorado y opción verde militar.
+              </p>
+              <div class="card__tags">
+                <span class="tech-tag">Rust</span>
+                <span class="tech-tag">Tauri</span>
+                <span class="tech-tag">PDF</span>
+                <span class="tech-tag">Word</span>
+              </div>
+              <div class="card__footer">
+                <span class="badge">Documentos</span>
+                <button class="btn btn--ghost btn--sm" type="button" data-open-modal="project-modal" data-project="zaragepdf" aria-haspopup="dialog" aria-controls="project-modal">
+                  Ver detalle
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                    <path d="M5 12h14"></path>
+                    <path d="m13 6 6 6-6 6"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal" id="zarageinstaller" data-project="zarageinstaller" data-category="desktop" data-architecture="Empaquetador y flujo de despliegue/instalación para distribuciones de escritorio del ecosistema Zarage, con pasos guiados y preparación del entorno Windows.">
+            <div class="card__media project-visual">
+              <span class="card__badge">Desktop &amp; OS · Deploy</span>
+              <div class="project-visual__window project-visual__window--center" aria-hidden="true">
+                <span class="project-visual__glyph">IN</span>
+                <div class="project-visual__line project-visual__line--gold"></div>
+                <div class="project-visual__line project-visual__line--short"></div>
+              </div>
+            </div>
+            <div class="card__body">
+              <div class="card__meta">
+                <span>08 · Desktop &amp; OS</span>
+                <span>PowerShell + Rust</span>
+              </div>
+              <h2 class="card__title">ZarageInstaller</h2>
+              <p class="card__text">
+                Empaquetador y flujo de despliegue/instalación para distribuciones de escritorio del ecosistema Zarage.
+              </p>
+              <div class="card__tags">
+                <span class="tech-tag">PowerShell</span>
+                <span class="tech-tag">Rust</span>
+                <span class="tech-tag">Windows</span>
+                <span class="tech-tag">Deploy</span>
+              </div>
+              <div class="card__footer">
+                <span class="badge">Instalación</span>
+                <button class="btn btn--ghost btn--sm" type="button" data-open-modal="project-modal" data-project="zarageinstaller" aria-haspopup="dialog" aria-controls="project-modal">
+                  Ver detalle
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                    <path d="M5 12h14"></path>
+                    <path d="m13 6 6 6-6 6"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal" id="socio-heart-link" data-project="socio-heart-link" data-category="web" data-architecture="Aplicación web desplegada en Lovable y accesible mediante navegador; interfaz responsive y sin dependencia de instalación local.">
+            <div class="card__media project-visual">
+              <span class="card__badge">Web &amp; Media · Lovable</span>
+              <div class="project-visual__window project-visual__window--center" aria-hidden="true">
+                <span class="project-visual__glyph">SH</span>
+                <div class="project-visual__line project-visual__line--gold"></div>
+                <div class="project-visual__line project-visual__line--short"></div>
+              </div>
+            </div>
+            <div class="card__body">
+              <div class="card__meta">
+                <span>09 · Web &amp; Media</span>
+                <span>Web · Lovable</span>
+              </div>
+              <h2 class="card__title">Socio Heart Link</h2>
+              <p class="card__text">
+                Aplicación web publicada en Lovable para conectar personas y compartir información desde cualquier navegador, sin instalaciones.
+              </p>
+              <div class="card__tags">
+                <span class="tech-tag">Web</span>
+                <span class="tech-tag">Lovable</span>
+                <span class="tech-tag">Responsive</span>
+              </div>
+              <div class="card__footer">
+                <span class="badge">Web</span>
+                <div class="card__footer-actions">
+                  <a class="card__link" href="https://socio-heart-link.lovable.app" target="_blank" rel="noopener noreferrer">Visitar sitio</a>
+                  <button class="btn btn--ghost btn--sm" type="button" data-open-modal="project-modal" data-project="socio-heart-link" aria-haspopup="dialog" aria-controls="project-modal">
+                    Ver detalle
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                      <path d="M5 12h14"></path>
+                      <path d="m13 6 6 6-6 6"></path>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="section__lead" id="projects-empty" role="status" hidden style="text-align: center; margin-top: 32px;">No hay proyectos en esta categoría.</p>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="contacto" aria-labelledby="portfolio-contact-title" style="padding-top: 0;">
+      <div class="container">
+        <article class="glass-card contact-card reveal" data-reveal>
+          <div class="contact-card__intro">
+            <span class="section__eyebrow">Contacto</span>
+            <h2 class="about-card__title" id="portfolio-contact-title">¿Tienes un proyecto en mente? <span class="text-gradient">Hablemos.</span></h2>
+            <p class="contact-card__text">
+              ¿Quieres construir una app de escritorio, una herramienta de privacidad o automatizar tu flujo de trabajo? Escríbeme y cuéntame qué necesitas.
+            </p>
+            <div class="contact-social">
+              <a class="contact-social__link" href="https://wa.me/573155696805" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de Andrés Ricardo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5Z"></path>
+                </svg>
+                WhatsApp
+              </a>
+              <a class="contact-social__link" href="https://github.com/Andrer712" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Andrés Ricardo">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.75 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.18-1.49 3.14-1.18 3.14-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"></path>
+                </svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-methods">
+            <div class="contact-method">
+              <span class="contact-method__label">Correo</span>
+              <a class="contact-method__value" href="mailto:andres.ricardo.col@gmail.com">andres.ricardo.col@gmail.com</a>
+              <button class="btn btn--ghost btn--sm js-copy" type="button" data-copy="andres.ricardo.col@gmail.com" data-copy-label="correo">Copiar correo</button>
+            </div>
+            <div class="contact-method">
+              <span class="contact-method__label">Celular / WhatsApp</span>
+              <a class="contact-method__value" href="https://wa.me/573155696805" target="_blank" rel="noopener noreferrer">+57 315 569 6805</a>
+              <button class="btn btn--ghost btn--sm js-copy" type="button" data-copy="+57 315 569 6805" data-copy-label="celular">Copiar número</button>
+            </div>
+          </div>
+        </article>
+        <p class="sr-only" id="copy-status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <span class="footer__brand">andrés<span class="brand__dev">.dev</span></span>
+        <p style="margin: 4px 0 0;">Ingeniero de Sistemas · Software con forma propia.</p>
+      </div>
+      <nav class="footer__links" aria-label="Navegación del pie de página">
+        <a href="../index.html">Inicio</a>
+        <a href="portafolio.html">Portafolio</a>
+        <a href="#contacto">Contacto</a>
+        <a href="https://github.com/Andrer712" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+      <p style="margin: 0;">© 2026 Andrés Ricardo</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-description" hidden>
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__dialog" id="modal-dialog" role="document" tabindex="-1">
+      <button class="modal__close" id="modal-close" type="button" data-modal-close aria-label="Cerrar detalle del proyecto">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+
+      <div class="modal__header">
+        <div>
+          <span class="modal__eyebrow" id="modal-eyebrow" data-modal-category>Detalle de proyecto</span>
+          <h2 class="modal__title" id="modal-title" data-modal-title>Proyecto</h2>
+          <p class="modal__subtitle" id="modal-subtitle" data-modal-tagline>Selecciona un proyecto para ver más información.</p>
+        </div>
+      </div>
+
+      <div class="modal__content" id="modal-content">
+        <p id="modal-description" data-modal-description>La descripción del proyecto aparecerá aquí.</p>
+
+        <div class="modal__section" id="modal-architecture-section" data-modal-architecture-section hidden>
+          <h3 class="modal__section-title">Arquitectura y cifrado</h3>
+          <p id="modal-architecture" data-modal-architecture></p>
+        </div>
+
+        <div class="modal__section" id="modal-points-section" data-modal-points-section>
+          <h3 class="modal__section-title">Puntos clave</h3>
+          <ul class="modal__points" id="modal-points" data-modal-points></ul>
+        </div>
+
+        <div class="chip-list" id="modal-tags" data-modal-stack aria-label="Tecnologías del proyecto"></div>
+        <div class="card__meta" id="modal-meta" data-modal-meta></div>
+      </div>
+
+      <div class="modal__footer">
+        <button class="btn btn--ghost" type="button" data-modal-close>Cerrar</button>
+        <a class="btn btn--primary" id="modal-link" data-modal-link href="../index.html#contacto">
+          Quiero algo así
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M5 12h14"></path>
+            <path d="m13 6 6 6-6 6"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09090B">
+  <meta name="description" content="Portafolio de Andrés Ricardo, Ingeniero de Sistemas. Software de conocimiento cero, herramientas nativas y automatización de alto rendimiento en Rust, Tauri, PowerShell WPF y Web.">
+  <meta name="author" content="Andrés Ricardo">
+  <meta property="og:title" content="Andrés Ricardo | Ingeniero de Sistemas — andrés.dev">
+  <meta property="og:description" content="Construyo software de conocimiento cero, herramientas nativas y automatización de alto rendimiento. If you can imagine it, it already has shape.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <title>Andrés Ricardo | Ingeniero de Sistemas — andrés.dev</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111114'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial, sans-serif' font-size='27' font-weight='700' fill='%23F5C518'%3EAR%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <div class="ambient" aria-hidden="true">
+    <div class="sphere sphere--one"></div>
+    <div class="sphere sphere--two"></div>
+    <div class="sphere sphere--three"></div>
+  </div>
+
+  <header class="navbar" id="site-header">
+    <nav class="navbar__inner" aria-label="Navegación principal">
+      <a class="brand brand--dev" href="index.html" aria-label="andrés.dev, ir al inicio">
+        <span class="brand__mark" aria-hidden="true">AR</span>
+        <span class="brand__text">
+          <span class="brand__name">andrés<span class="brand__dev">.dev</span></span>
+        </span>
+      </a>
+
+      <ul class="nav-links" id="primary-navigation">
+        <li><a class="nav-link" href="index.html" aria-current="page">Inicio</a></li>
+        <li><a class="nav-link" href="vistas/portafolio.html">Portafolio</a></li>
+        <li><a class="nav-link" href="#contacto">Contacto</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="nav-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="Abrir menú de navegación">
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="container">
+        <article class="glass-card hero-capsule animate-fade-up">
+          <span class="hero-capsule__corner hero-capsule__corner--tl">ZARAGE // ECOSYSTEM</span>
+          <span class="hero-capsule__corner hero-capsule__corner--tr">COLOMBIA · 2026</span>
+          <span class="hero-capsule__corner hero-capsule__corner--bl">andres.ricardo.col@gmail.com</span>
+          <span class="hero-capsule__corner hero-capsule__corner--br">WIN · ANDROID · WEB</span>
+
+          <div class="hero-capsule__inner">
+            <p class="hero-capsule__role">
+              <span class="hero-capsule__pulse" aria-hidden="true"></span>
+              INGENIERO DE SISTEMAS
+            </p>
+            <h1 class="hero-capsule__title" id="hero-title">Hola, soy <span class="text-gradient">Andrés Ricardo.</span></h1>
+            <p class="hero-capsule__lead">
+              Construyo software de conocimiento cero, herramientas nativas y automatización de alto rendimiento.
+              <span class="hero-capsule__mantra">If you can imagine it, it already has shape.</span>
+            </p>
+            <div class="hero-capsule__actions">
+              <a class="btn btn--primary btn--lg" href="vistas/portafolio.html">
+                Explorar 9 proyectos
+                <span aria-hidden="true">→</span>
+              </a>
+              <a class="btn btn--ghost btn--lg" href="#contacto">Contactar</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--bento" aria-label="Sobre mí y stack técnico">
+      <div class="container">
+        <div class="bento-grid">
+          <article class="glass-card about-card" id="sobre-mi" data-reveal="scale">
+            <div class="about-card__media">
+              <div class="about-photo">
+                <img src="assets/img/perfil.webp" alt="Andrés Ricardo - Ingeniero de Sistemas">
+              </div>
+              <div class="about-card__badge">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span>Open for New Projects</span>
+              </div>
+            </div>
+
+            <div class="about-card__copy">
+              <span class="section__eyebrow">Sobre mí</span>
+              <h2 class="about-card__title">El ingeniero que convierte ideas en <span class="text-gradient">software real</span></h2>
+              <p class="about-card__text">
+                Soy Andrés Ricardo, Ingeniero de Sistemas. Diseño y desarrollo aplicaciones de escritorio y móviles con Rust y Tauri, soluciones de seguridad con cifrado local y en la nube, y automatizaciones para Windows y Android.
+              </p>
+              <p class="about-card__text">
+                Me muevo entre el bajo nivel y la interfaz con un mismo criterio: que cada herramienta sea rápida, privada y directa, sin cuentas innecesarias ni ruido.
+              </p>
+              <ul class="chip-list" aria-label="Especialidades">
+                <li class="tech-tag">Rust &amp; Tauri</li>
+                <li class="tech-tag">Criptografía aplicada</li>
+                <li class="tech-tag">Automatización</li>
+                <li class="tech-tag">Local-first</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="glass-card stack-card" id="skills" data-reveal="right">
+            <span class="section__eyebrow">Stack técnico</span>
+            <h2 class="about-card__title">Tecnología elegida <span class="text-gradient">con intención</span></h2>
+            <ul class="stack-list">
+              <li class="stack-item">
+                <span class="stack-item__index">01</span>
+                <span class="stack-item__name">Rust</span>
+                <span class="stack-item__desc">Núcleo nativo, seguro y de alto rendimiento.</span>
+              </li>
+              <li class="stack-item">
+                <span class="stack-item__index">02</span>
+                <span class="stack-item__name">Tauri</span>
+                <span class="stack-item__desc">Aplicaciones de escritorio ligeras y multiplataforma.</span>
+              </li>
+              <li class="stack-item">
+                <span class="stack-item__index">03</span>
+                <span class="stack-item__name">Criptografía AEAD</span>
+                <span class="stack-item__desc">Cifrado autenticado con claves locales y sincronización segura.</span>
+              </li>
+              <li class="stack-item">
+                <span class="stack-item__index">04</span>
+                <span class="stack-item__name">PowerShell WPF</span>
+                <span class="stack-item__desc">Interfaces nativas y automatización para Windows.</span>
+              </li>
+              <li class="stack-item">
+                <span class="stack-item__index">05</span>
+                <span class="stack-item__name">Web</span>
+                <span class="stack-item__desc">Experiencias rápidas, accesibles y sin fricción.</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--bento" id="proyectos" aria-labelledby="proyectos-title">
+      <div class="container">
+        <div class="section__header section__header--split">
+          <div>
+            <span class="section__eyebrow">Proyectos destacados</span>
+            <h2 class="section__title" id="proyectos-title">Ideas que ya <span>toman forma</span></h2>
+          </div>
+          <a class="btn btn--gold-outline btn--sm" href="vistas/portafolio.html">
+            Ver los 9 proyectos
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="preview-grid">
+          <article class="glass-card project-preview" data-reveal>
+            <div class="project-preview__top">
+              <span class="project-preview__index">01</span>
+              <span class="project-preview__badge">Zero-Knowledge</span>
+            </div>
+            <h3 class="project-preview__title">ZarageNotes</h3>
+            <p class="project-preview__text">
+              Bloc de notas y gestor de secretos de conocimiento cero para Windows y Android. Bóveda local, sincronización cifrada y desbloqueo rápido.
+            </p>
+            <div class="card__tags">
+              <span class="tech-tag">Rust</span>
+              <span class="tech-tag">Tauri</span>
+              <span class="tech-tag">XChaCha20-Poly1305</span>
+            </div>
+            <a class="project-preview__link" href="vistas/portafolio.html#zaragenotes">Ver proyecto <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="glass-card project-preview" data-reveal style="--reveal-delay: 90ms">
+            <div class="project-preview__top">
+              <span class="project-preview__index">02</span>
+              <span class="project-preview__badge">Firmas multiparte</span>
+            </div>
+            <h3 class="project-preview__title">ZarageElesi</h3>
+            <p class="project-preview__text">
+              Flujo de firmas digitales multiparte: sube el documento, ubica los campos, envía enlaces a cada firmante y consolida un único PDF final.
+            </p>
+            <div class="card__tags">
+              <span class="tech-tag">Rust</span>
+              <span class="tech-tag">Tauri</span>
+              <span class="tech-tag">PDF</span>
+            </div>
+            <a class="project-preview__link" href="vistas/portafolio.html#zarageelesi">Ver proyecto <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="glass-card project-preview" data-reveal style="--reveal-delay: 180ms">
+            <div class="project-preview__top">
+              <span class="project-preview__index">03</span>
+              <span class="project-preview__badge">Desktop &amp; OS</span>
+            </div>
+            <h3 class="project-preview__title">ZarageDatalinker</h3>
+            <p class="project-preview__text">
+              Script en PowerShell WPF que mueve carpetas pesadas a otro disco y conserva la compatibilidad con enlaces de unión mklink /J.
+            </p>
+            <div class="card__tags">
+              <span class="tech-tag">PowerShell</span>
+              <span class="tech-tag">WPF</span>
+              <span class="tech-tag">Windows</span>
+            </div>
+            <a class="project-preview__link" href="vistas/portafolio.html#zaragedatalinker">Ver proyecto <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--bento" id="contacto" aria-labelledby="contacto-title">
+      <div class="container">
+        <article class="glass-card contact-card" data-reveal>
+          <div class="contact-card__intro">
+            <span class="section__eyebrow">Contacto</span>
+            <h2 class="about-card__title" id="contacto-title">¿Tienes una idea? <span class="text-gradient">Démosle forma.</span></h2>
+            <p class="contact-card__text">
+              ¿Quieres construir una app de escritorio, una herramienta de privacidad o automatizar tu flujo de trabajo? Escríbeme y cuéntame qué necesitas.
+            </p>
+            <div class="contact-social">
+              <a class="contact-social__link" href="https://wa.me/573155696805" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de Andrés Ricardo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5Z"></path>
+                </svg>
+                WhatsApp
+              </a>
+              <a class="contact-social__link" href="https://github.com/Andrer712" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Andrés Ricardo">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.75 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.18-1.49 3.14-1.18 3.14-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"></path>
+                </svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-methods">
+            <div class="contact-method">
+              <span class="contact-method__label">Correo</span>
+              <a class="contact-method__value" href="mailto:andres.ricardo.col@gmail.com">andres.ricardo.col@gmail.com</a>
+              <button class="btn btn--ghost btn--sm js-copy" type="button" data-copy="andres.ricardo.col@gmail.com" data-copy-label="correo">Copiar correo</button>
+            </div>
+
+            <div class="contact-method">
+              <span class="contact-method__label">Celular / WhatsApp</span>
+              <a class="contact-method__value" href="https://wa.me/573155696805" target="_blank" rel="noopener noreferrer">+57 315 569 6805</a>
+              <button class="btn btn--ghost btn--sm js-copy" type="button" data-copy="+57 315 569 6805" data-copy-label="celular">Copiar número</button>
+            </div>
+          </div>
+        </article>
+        <p class="sr-only" id="copy-status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <span class="footer__brand">andrés<span class="brand__dev">.dev</span></span>
+        <p style="margin: 4px 0 0;">Ingeniero de Sistemas · Software con forma propia.</p>
+      </div>
+      <nav class="footer__links" aria-label="Navegación del pie de página">
+        <a href="index.html">Inicio</a>
+        <a href="vistas/portafolio.html">Portafolio</a>
+        <a href="#contacto">Contacto</a>
+        <a href="https://github.com/Andrer712" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+      <p style="margin: 0;">© 2026 Andrés Ricardo</p>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (!finePointer || reduceMotion) return;
+
+      document.querySelectorAll(".glass-card").forEach((card) => {
+        card.addEventListener("pointermove", (event) => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty("--mouse-x", `${event.clientX - rect.left}px`);
+          card.style.setProperty("--mouse-y", `${event.clientY - rect.top}px`);
+        });
+        card.addEventListener("pointerleave", () => {
+          card.style.removeProperty("--mouse-x");
+          card.style.removeProperty("--mouse-y");
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
